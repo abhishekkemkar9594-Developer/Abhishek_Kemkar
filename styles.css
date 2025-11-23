@@ -1,0 +1,217 @@
+/*
+Author: Abhishek Kemkar
+Date: 27/10/2025
+File Name: styles.css
+*/
+
+/* 100SMILES Dental Care CSS Reset */
+
+/* Global Styling Applied */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FFE4B5;
+    color: #333;
+    line-height: 1.6;
+}
+
+#container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);        /* This is to provide shadows to boxes for better aesthetics */
+}
+
+/* Header Styling */
+header {
+    text-align: center;
+    background-color: #FF9F66;
+    color: #fff;
+    padding: 20px 10px;
+}
+
+header .logo {
+    width: 120px;
+    height: auto;
+}
+
+header h1 {
+    margin-top: 10px;
+    font-size: 2em;
+}
+
+/* Navigation Bar Styling */
+nav {
+    background-color: #8B4513;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: block;
+    border-top: 1px solid #FF9F66;
+}
+
+nav li a {
+    display: block;
+    padding: 12px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+nav li a:hover,
+nav li a.active {
+    background-color: #FF9F66;
+}
+
+/* Main Content Styling */
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: #8B4513;
+}
+
+h3 {
+    color: #FF6347;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+/* Styling for the Our Services Page - Particularly to the Staff Members Section */
+.service-item,
+.staff-member {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.service-img,
+.staff-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+}
+
+/* Button Styling & Call to Action */
+.cta-button {
+    display: inline-block;
+    background-color: #FF9F66;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #FF7F50;
+}
+
+/* Styling for Forms */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    margin-right: 10px;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    background-color: #8B4513;
+    color: #fff;
+    padding: 15px;
+    font-size: 0.9em;
+}
+
+footer a {
+    color: #FF9F66;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile & Tablet Responsive Design Styling */
+@media screen and (min-width: 630px) {
+    nav li {
+        display: inline-block;
+        border-top: none;
+        border-right: 1px solid #FF9F66;
+    }
+
+    nav li:last-child {
+        border-right: none;
+    }
+
+    nav li a {
+        padding: 14px 25px;
+        font-size: 1.1em;
+    }
+
+    main {
+        padding: 30px 50px;
+    }
+}
+
+@media screen and (min-width: 900px) {
+    .service-item,
+    .staff-member {
+        display: inline-block;
+        width: 45%;
+        vertical-align: top;
+        margin: 2%;
+    }
+
+    .service-item img,
+    .staff-member img {
+        max-width: 90%;
+    }
+}
+
+main::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* 100SMILES Dental Care Clinic Front Logo */
+.main-image {
+    display: block;
+    max-width: 70%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Subtle Box Shadow */
+}
